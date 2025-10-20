@@ -1,9 +1,11 @@
-import TotalCards from "./components/TotalCards";
+import SliderInput from "./components/SliderInput";
 
 function App() {
   return (
     <>
-      <TotalCards></TotalCards>
+      <div className="container mx-auto">
+        <SliderInput></SliderInput>
+      </div>
     </>
   );
 }
